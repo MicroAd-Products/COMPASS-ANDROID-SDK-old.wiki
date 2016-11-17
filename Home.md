@@ -46,18 +46,18 @@ APIレベル15以上のアプリケーションに対応
  	* ユーザパーミッション
  	<html>
 	<pre>
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    `<uses-permission android:name="android.permission.INTERNET" />`
+    `<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />`
+    `<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>`
 	</pre>
 	</html>
 	* メタデータ(インターステシャル広告を使用しない場合はインライン広告枠コードのみ)
 	<html>
 	<pre>
-    <meta-data android:value="@string/interstitial_spot_id"
-    	android:name="CompassSDKInterstitialSpotID" />
-    <meta-data android:value="@string/inline_spot_id"
-    	android:name="CompassSDKInlineSpotID" />
+    `<meta-data android:value="@string/interstitial_spot_id"
+    	android:name="CompassSDKInterstitialSpotID" />`
+    `<meta-data android:value="@string/inline_spot_id"
+    	android:name="CompassSDKInlineSpotID" />`
 	</pre>
 	</html>
 	![setting3](https://cloud.githubusercontent.com/assets/22636190/20306852/e5a4f526-ab7f-11e6-910a-bf3f3b397254.png)
