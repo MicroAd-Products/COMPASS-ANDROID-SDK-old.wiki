@@ -8,7 +8,7 @@ APIレベル15以上のアプリケーションに対応
 
 ## 実装手順
 
-### CompassSDKのインポート 
+## CompassSDKのインポート 
 
  1. ファイル」→「New」→「New Module」を選択し、ウィザードを開く
  ![インポート手順](https://cloud.githubusercontent.com/assets/22636190/20306843/e580d09c-ab7f-11e6-97ce-77008bc80a5a.png)     
@@ -17,7 +17,7 @@ APIレベル15以上のアプリケーションに対応
  1. File name」にダウンロードした「compasssdk-release.aar」を選択し「終了」を押す  
  ![インポート手順](https://cloud.githubusercontent.com/assets/22636190/20306844/e58179c0-ab7f-11e6-9c54-f17996626a07.png)
 
-### SDKを使用するための設定
+## SDKを使用するための設定
 
 1. build.gradleに以下の処理を追加する
 	<html>
@@ -64,9 +64,15 @@ APIレベル15以上のアプリケーションに対応
 1. 「ビルド」→「Clean Project」を選択し、クリーンビルドを行う
 ![setting4](https://cloud.githubusercontent.com/assets/22636190/20306851/e5a3289a-ab7f-11e6-8185-4b14def563ec.png)
 
-### インライン広告設定手順
-(Android4.2.2以前を対象としたはアプリ一つのViewに対して10以下の広告数にすること)
- 
+
+## インライン広告設定手順
+### Flagment使用版
+* Activityのライフサイクルに干渉をされないため、画面の再描画が起きても広告表示に影響がありません。
+* 広告の再描画を行う場合はredrawメソッドを使用します。この際はIMPも再計測されます。
+* Android4.2.2以前を対象としたアプリは一つのViewに対して10以下という広告数制限があります
+
+***
+
 1. インライン広告を表示させる場所にFrameLayoutを挿入する
 1. 1.で挿入したFrameLayoutにIDを設定する
 1. メンバ変数に以下の宣言を追加する 
@@ -183,8 +189,15 @@ APIレベル15以上のアプリケーションに対応
 </html>
 
 
-### ListView内に広告表示を行う場合の設定手順
-listView内にインライン広告を表示したい場合は以下のように設定する
+***
+
+## Webview単体版
+* Activityの干渉を受けるため、画面の再描画が起きると広告が消えます。
+* 親要素のView構成に影響を受けます。（表示領域など）
+* 広告の再描画を行う場合はredrawメソッドを使用します。この際はIMPも再計測されます。
+* ListView内に同一広告IDで複数表示することも可能です。詳しくはマニュアル下部の広告設定サンプルをご確認ください。
+
+***
  
 1. WebViewを挿入する
 1. 1.で挿入したWebViewにIDを設定する
@@ -231,7 +244,7 @@ listView内にインライン広告を表示したい場合は以下のように
 </html>
 
 
-### インターステシャル広告設定手順
+## インターステシャル広告設定手順
 インターステシャル広告を使用する場合に設定する  
 
 
@@ -329,8 +342,9 @@ listView内にインライン広告を表示したい場合は以下のように
   </tr>
  </table>
 </html>
-	
-### 広告設定手順サンプル
+
+
+## 広告設定手順サンプル
  * インライン広告とインターステシャル広告
 ![samplecode](https://cloud.githubusercontent.com/assets/22636190/20306847/e585b1b6-ab7f-11e6-8b2e-6cefc38d10a1.png)
 
@@ -338,8 +352,8 @@ listView内にインライン広告を表示したい場合は以下のように
  * ListView内のインライン広告
 ![samplecode2](https://cloud.githubusercontent.com/assets/22636190/20306848/e59f77c2-ab7f-11e6-96a2-aa8c75e719c7.png)
 
-	
-### エラーメッセージ
+
+## エラーメッセージ
 CompassSDKでは、以下のエラーメッセージを出力します  
 
 <html>
@@ -373,7 +387,7 @@ CompassSDKでは、以下のエラーメッセージを出力します
 </html>
 
 
-### 広告が表示されない場合
+## 広告が表示されない場合
 
  * 広告読み込み時にアプリケーションが落ちた場合  
  AndroidManifest.xmlのメタデータに広告枠コードが設定されているか、確認をしてください 
@@ -386,6 +400,7 @@ CompassSDKでは、以下のエラーメッセージを出力します
  
  * 「Tag:Maiactivity,Text:ERROR_SYSTEM」や「Tag:Maiactivity,Text:RESPONS_IS_NULL」「Tag:Maiactivity,Text:FAILURE_RTB」が発生した場合  
  APIからのレスポンスに問題があります。問い合わせをしてください
+
 
 
 # AdMobメディテーション連携
