@@ -14,7 +14,7 @@ APIレベル15以上のアプリケーションに対応
  ![インポート手順](https://cloud.githubusercontent.com/assets/22636190/20306843/e580d09c-ab7f-11e6-97ce-77008bc80a5a.png)     
  1. Import .JAR/.AAR Package」を選択し「次へ」を押す  
  ![インポート手順](https://cloud.githubusercontent.com/assets/22636190/20306845/e58265e2-ab7f-11e6-8216-47573259ec36.png)
- 1. File name」にダウンロードした「compasssdk-release.aar」を選択し「終了」を押す  
+ 1. File name」にダウンロードした「compasssdk.aar」を選択し「終了」を押す  
  ![インポート手順](https://cloud.githubusercontent.com/assets/22636190/20306844/e58179c0-ab7f-11e6-9c54-f17996626a07.png)
 
 ## SDKを使用するための設定
