@@ -423,3 +423,4 @@ CompassSDKでは、以下のエラーメッセージを出力します
 	 	Compassから発行されたSpotID
 	 
 	 ![admob04](https://cloud.githubusercontent.com/assets/22636190/20306846/e582e5bc-ab7f-11e6-9177-d2ee247cc484.png)
+1. ※Admobメディエーション時はCOMPASSの広告枠拡大機能は無効となりますのでご了承ください
