@@ -1,5 +1,3 @@
-# COMPASS SDK (Android) FAQ
-
 ## 困ったときの Q&A
 
 **Q. 'W/Ads: There was a problem getting an ad response. ErrorCode: 1' というエラーが出て広告が表示されません.**

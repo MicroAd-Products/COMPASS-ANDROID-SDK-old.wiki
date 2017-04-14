@@ -1,5 +1,3 @@
-# COMPASS SDK (Android) FAQ
-
 ## Troubleshooting
 
 **Q. 'W/Ads: There was a problem getting an ad response. ErrorCode: 1' is printed in the console.**
